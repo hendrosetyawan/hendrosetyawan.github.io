@@ -6,7 +6,7 @@
     "email": "hendro.setyawan@tamu.edu",
     "phone": "(979) 224-2144",
     "url": "https://www.linkedin.com/in/hendro-setyawan-tamu",
-    "summary": "Data engineer and M.S. Data Science candidate at Texas A&M (graduating December 2026) with 15 years building and governing large-scale operational data for Indonesia's national electric utility. Ships Python and SQL ETL/ELT pipelines, standardized reporting models, and data-compliance rules over multi-year transactional datasets spanning 65 enterprises and 81 institutions.",
+    "summary": "Data engineer and M.S. Data Science graduate of Texas A&M (December 2026) with 15 years building and governing large-scale operational data for Indonesia's national electric utility. Ships Python and SQL ETL/ELT pipelines, standardized reporting models, and data-compliance rules over multi-year transactional datasets spanning 65 enterprises and 81 institutions.",
     "location": {
       "city": "College Station",
       "countryCode": "US",
@@ -43,7 +43,7 @@
     },
     {
       "name": "PLN (Indonesian State Electricity Company)",
-      "position": "Senior Regulatory Affairs Specialist",
+      "position": "Regulatory Affairs Specialist",
       "location": "Jakarta, Indonesia",
       "startDate": "2019-09-01",
       "endDate": "2021-12-31"
@@ -100,11 +100,21 @@
     {
       "title": "3rd Place, 2026 AgTech Hackathon (Precision Digital Agriculture, Corn Breeding Track)",
       "date": "2026-09-13",
-      "summary": "[demeter-aggie-bayer.web.app](https://demeter-aggie-bayer.web.app) \u2014 Team Demeter, 5 members. Built BreedScope, a genomic-selection pipeline and decision dashboard, hosted with Bayer and Texas A&M AgriLife Research.",
+      "summary": "[demeter-aggie-bayer.web.app](https://demeter-aggie-bayer.web.app) — Team Demeter, 5 members. Built BreedScope, a genomic-selection pipeline and decision dashboard, hosted with Bayer and Texas A&M AgriLife Research.",
       "url": "https://demeter-aggie-bayer.web.app"
     }
   ],
   "certificates": [
+    {
+      "name": "Foundations of Modern Data Center Physical Infrastructure Management",
+      "issuer": "Schneider Electric University",
+      "date": "2026-10-18"
+    },
+    {
+      "name": "Building Agentic AI Applications with LLMs",
+      "issuer": "NVIDIA",
+      "date": "2026-11-01"
+    },
     {
       "name": "Model Context Protocol: Advanced Topics",
       "issuer": "Anthropic"
@@ -218,9 +228,21 @@
       "url": "https://github.com/hendrosetyawan/breedscope"
     },
     {
+      "name": "RackIQ",
+      "startDate": "2026-10-01",
+      "endDate": "2026-10-31",
+      "description": "Predictive hardware-failure and cited RCA copilot for data-center operations. Predicts component failure 72 hours ahead with SHAP explanations and recommends the fix that held in a 12-month incident history. Python models on synthetic data; D3.js and three.js dashboard. Prototype-phase finalist, ABB Accelerator 2026 (two-person team).",
+      "highlights": [
+        "72-hour failure-risk models with SHAP",
+        "Cited root-cause recommendations",
+        "Spare-part stock linkage"
+      ],
+      "url": "https://github.com/hendrosetyawan/rackiq"
+    },
+    {
       "name": "AutoScopy",
       "startDate": "2026-09-01",
-      "description": "Classical computer-vision pipeline that aligns 268 FIB-SEM serial sections (slice-to-slice jitter 9.3 \u2192 0.4 px) and segments a copper\u2013tungsten film into 5,664 individual 3D grains; 5.4 min and 1.7 GB RAM on a laptop, also runs on Google Colab.",
+      "description": "Classical computer-vision pipeline that aligns 268 FIB-SEM serial sections (slice-to-slice jitter 9.3 → 0.4 px) and segments a copper–tungsten film into 5,664 individual 3D grains; 5.4 min and 1.7 GB RAM on a laptop, also runs on Google Colab.",
       "highlights": [
         "Edge + ORB/RANSAC shift estimates, two-stage rigid and AMST alignment",
         "3D distance-transform watershed with the true anisotropic voxel size",
@@ -236,6 +258,30 @@
         "MCP tool servers",
         "Schema-adaptive RAG over structured grid data"
       ]
+    },
+    {
+      "name": "HV Substation Design Validation, Java (15 projects)",
+      "startDate": "2011-08-01",
+      "endDate": "2013-05-31",
+      "description": "Design validation as System Validation Engineer at PLN: drawings and calculations reviewed for code compliance and equipment interoperability before construction. 150 kV conventional: Nguntoronadi, Balapulang, Sayung ext., Paciran ext., Bandung Selatan ext., Kadipaten, Juishin. 150 kV GIS: Braga, Buduran, Gandaria, Pantai Indah Kapuk, Alam Sutera, Jakarta Garden City, Harapan Indah, Antasari."
+    },
+    {
+      "name": "150 kV GIS, Cable and 500 kV Extensions (Java-Bali)",
+      "startDate": "2013-05-01",
+      "endDate": "2016-09-30",
+      "description": "Site coordination of construction and energization as Project Site Coordinator: GIS Bintaro and Bintaro II, 150 kV Bintaro to Bintaro II cable, Puncak Ardi Mulya II, GIS Depok II extension, and the 500 kV GITET Balaraja and Pedan extensions. Part of 30+ grid projects (USD 60M) with zero major safety incidents."
+    },
+    {
+      "name": "Procurement: Rajapaksi, Puncak Ardi Mulya and Pelindo II Substations",
+      "startDate": "2016-09-01",
+      "endDate": "2019-09-30",
+      "description": "Chaired procurement for the Rajapaksi 150 kV, Puncak Ardi Mulya 150 kV and Pelindo II substation packages, from tender to contract finalization. Part of USD 300M+ in tenders vetting 200+ contractors at 100% compliance."
+    },
+    {
+      "name": "Rembang Coal-fired Power Plant, 2x300 MW",
+      "startDate": "2010-08-01",
+      "endDate": "2011-08-31",
+      "description": "Commissioning of the 2x300 MW units at PLTU Rembang through operational certification and synchronization to the Java-Bali grid; directed performance testing across 6 vendors on a USD 350M project."
     }
   ]
 }
