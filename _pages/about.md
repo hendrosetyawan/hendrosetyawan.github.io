@@ -32,7 +32,7 @@ For fifteen years at **PLN**, Indonesia's national electric utility, the data *w
 
 Before that I spent nine years building the grid itself: 50+ transmission, substation, and generation projects, including nodes of the Java–Bali 500 kV backbone and more than a dozen gas-insulated substations threaded through dense urban Jakarta, where overhead lines were not an option.
 
-I completed an **M.S. in Data Science at Texas A&M** in December 2026. The work since then is below.
+I am completing an **M.S. in Data Science at Texas A&M**, graduating in May 2027. Recent work is below.
 
 **Toolkit.** Python first: pandas, NumPy, SciPy, scikit-learn, LightGBM, PyTorch and FastAPI, with SQL on the warehouse side. I reach for D3.js and three.js only when a result needs to be explored visually. [Every repository](/repositories/) says what its Python does.
 
@@ -46,4 +46,4 @@ I completed an **M.S. in Data Science at Texas A&M** in December 2026. The work 
 
 Most data candidates have the stack but not the domain. Most utility engineers have the domain but not the stack. I have both, at national scale.
 
-I am looking for **data engineering, data science, and ML engineering roles**, and I am available to start now. The fastest way to reach me is [email](mailto:hendro.setyawan@tamu.edu).
+I am looking for **data engineering, data science, and ML engineering roles**, and I can start full-time after I graduate in May 2027. The fastest way to reach me is [email](mailto:hendro.setyawan@tamu.edu).
